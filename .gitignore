@@ -1,0 +1,6 @@
+# Mantener solo las fotos seleccionadas y cancion.mp3 en GitHub Pages
+# (los archivos originales de WhatsApp siguen intactos en tu PC)
+assets/fotos/WhatsApp*
+assets/musica/WhatsApp*
+.DS_Store
+Thumbs.db

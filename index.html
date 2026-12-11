@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eduardo &amp; Ingrid — 39 Años de Casados</title>
+  <meta name="description" content="Invitación especial por los 39 años de casados de Eduardo &amp; Ingrid. Domingo 13 de diciembre, cena viendo el sunset en Restaurante Javier, Barranco." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph para vista previa bonita al enviar por WhatsApp -->
+  <meta property="og:title" content="Eduardo & Ingrid — 39 Años de Casados" />
+  <meta property="og:description" content="Domingo 13 de diciembre • Salimos 4:00 PM rumbo a Restaurante Javier, Barranco, para una cena viendo el sunset." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://teffencillo.github.io/aniversario-eduardo-ingrid/assets/fotos/portada.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Tipografías editoriales -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Sacramento&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+  <!-- Textura sutil de papel artesanal -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       ESCENA 1: SOBRE INTERACTIVO DE ENTRADA
+       ========================================================= -->
+  <section id="envelope-screen" class="envelope-screen" aria-label="Sobre de invitación">
+    <div class="sunset-orb" aria-hidden="true"></div>
+    <div class="sunset-ambient" aria-hidden="true"></div>
+    <div class="motes-layer" id="intro-motes" aria-hidden="true"></div>
+
+    <!-- Hojas de palmera sutiles en las esquinas -->
+    <svg class="palm-corner palm-left" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+      <path d="M-10 10 C40 40 90 60 155 120" stroke="currentColor" stroke-width="1.4" opacity="0.45" />
+      <path d="M10 22 C65 18 115 35 160 72" stroke="currentColor" stroke-width="1.1" opacity="0.35" />
+      <path d="M35 38 C80 42 125 66 158 106" stroke="currentColor" stroke-width="1.1" opacity="0.35" />
+      <path d="M58 55 C90 74 118 106 136 146" stroke="currentColor" stroke-width="1.1" opacity="0.35" />
+      <path d="M18 30 C26 78 46 122 80 162" stroke="currentColor" stroke-width="1.1" opacity="0.35" />
+      <path d="M2 16 C4 68 18 114 44 156" stroke="currentColor" stroke-width="1" opacity="0.3" />
+    </svg>
+    <svg class="palm-corner palm-right" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+      <path d="M230 10 C180 40 130 60 65 120" stroke="currentColor" stroke-width="1.4" opacity="0.45" />
+      <path d="M210 22 C155 18 105 35 60 72" stroke="currentColor" stroke-width="1.1" opacity="0.35" />
+      <path d="M185 38 C140 42 95 66 62 106" stroke="currentColor" stroke-width="1.1" opacity="0.35" />
+      <path d="M162 55 C130 74 102 106 84 146" stroke="currentColor" stroke-width="1.1" opacity="0.35" />
+      <path d="M202 30 C194 78 174 122 140 162" stroke="currentColor" stroke-width="1.1" opacity="0.35" />
+      <path d="M218 16 C216 68 202 114 176 156" stroke="currentColor" stroke-width="1" opacity="0.3" />
+    </svg>
+
+    <div class="envelope-stage">
+      <p class="envelope-eyebrow">Una invitación especial de su familia</p>
+      <h1 class="envelope-names">Eduardo &amp; Ingrid</h1>
+      <p class="envelope-subdate">Domingo 13 de Diciembre • Barranco</p>
+
+      <button
+        id="open-envelope-btn"
+        class="envelope-wrapper"
+        type="button"
+        aria-label="Abrir invitación y reproducir música"
+      >
+        <div class="envelope-shadow"></div>
+        <div class="envelope-back"></div>
+
+        <div class="envelope-letter">
+          <span class="letter-mini-tag">1987 — 2026</span>
+          <span class="letter-mini-title">39 Años</span>
+          <span class="letter-mini-sub">Sunset en Barranco</span>
+        </div>
+
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+
+        <div class="wax-seal" aria-hidden="true">
+          <span class="wax-seal-monogram">E &amp; I</span>
+          <span class="wax-seal-year">39</span>
+        </div>
+      </button>
+
+      <p class="envelope-hint">
+        <span class="hint-dot" aria-hidden="true"></span>
+        Toca el sello para abrir su sorpresa
+      </p>
+    </div>
+
+    <!-- Ondas costeras animadas -->
+    <svg class="intro-waves" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true">
+      <path class="wave-slow" d="M0,56 C240,110 480,14 720,62 C960,110 1200,22 1440,66 L1440,130 L0,130 Z" fill="rgba(200, 104, 75, 0.12)" />
+      <path class="wave-med" d="M0,80 C300,32 600,118 900,70 C1140,32 1320,84 1440,74 L1440,130 L0,130 Z" fill="rgba(23, 49, 82, 0.1)" />
+    </svg>
+  </section>
+
+  <!-- =========================================================
+       CONTENIDO PRINCIPAL DE LA INVITACIÓN
+       ========================================================= -->
+  <main id="invitation-content" class="invitation-content" aria-hidden="true">
+
+    <!-- HERO / PORTADA EDITORIAL SUNSET EN BARRANCO -->
+    <header class="hero">
+      <div class="hero-sun-disc" aria-hidden="true"></div>
+      <div class="motes-layer" id="hero-motes" aria-hidden="true"></div>
+
+      <!-- Palmeras costeras enmarcando la portada -->
+      <svg class="palm-corner palm-left hero-palm" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+        <path d="M-10 10 C40 40 90 60 155 120" stroke="currentColor" stroke-width="1.5" opacity="0.45" />
+        <path d="M10 22 C65 18 115 35 160 72" stroke="currentColor" stroke-width="1.1" opacity="0.38" />
+        <path d="M35 38 C80 42 125 66 158 106" stroke="currentColor" stroke-width="1.1" opacity="0.38" />
+        <path d="M58 55 C90 74 118 106 136 146" stroke="currentColor" stroke-width="1.1" opacity="0.38" />
+        <path d="M18 30 C26 78 46 122 80 162" stroke="currentColor" stroke-width="1.1" opacity="0.38" />
+      </svg>
+      <svg class="palm-corner palm-right hero-palm" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+        <path d="M230 10 C180 40 130 60 65 120" stroke="currentColor" stroke-width="1.5" opacity="0.45" />
+        <path d="M210 22 C155 18 105 35 60 72" stroke="currentColor" stroke-width="1.1" opacity="0.38" />
+        <path d="M185 38 C140 42 95 66 62 106" stroke="currentColor" stroke-width="1.1" opacity="0.38" />
+        <path d="M162 55 C130 74 102 106 84 146" stroke="currentColor" stroke-width="1.1" opacity="0.38" />
+        <path d="M202 30 C194 78 174 122 140 162" stroke="currentColor" stroke-width="1.1" opacity="0.38" />
+      </svg>
+
+      <div class="container hero-inner">
+        <div class="hero-badge reveal">
+          <span>1987</span>
+          <span class="badge-dot">✦</span>
+          <span>39 AÑOS DE CASADOS</span>
+          <span class="badge-dot">✦</span>
+          <span>2026</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Eduardo <span class="amp">&amp;</span> Ingrid
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Su aniversario es el lunes 14 de diciembre, pero lo celebramos por adelantado este
+          <strong>domingo 13</strong> frente al mar, viendo caer el sol en Barranco.
+        </p>
+
+        <!-- MARCO ARQUEADO COSTERO CON HALO DORADO -->
+        <figure class="hero-arch-frame reveal">
+          <div class="arch-halo" aria-hidden="true"></div>
+          <div class="arch-border-outer">
+            <div class="arch-image-wrap">
+              <img
+                id="hero-photo"
+                src="assets/fotos/portada.jpg"
+                alt="Eduardo e Ingrid"
+                class="arch-photo"
+                onerror="this.classList.add('is-missing'); this.nextElementSibling.classList.add('is-visible');"
+              />
+              <div class="photo-placeholder">
+                <svg class="placeholder-sun" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                  <circle cx="40" cy="40" r="18" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M12 56 Q26 48 40 56 T68 56" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+                <span class="placeholder-label">Foto principal aquí</span>
+                <span class="placeholder-path">assets/fotos/portada.jpg</span>
+              </div>
+            </div>
+          </div>
+
+          <figcaption class="hero-caption">
+            Treinta y nueve años caminando juntos
+          </figcaption>
+        </figure>
+
+        <!-- Separador Sunset SVG -->
+        <div class="sunset-divider reveal" aria-hidden="true">
+          <svg viewBox="0 0 260 44" fill="none">
+            <line x1="0" y1="26" x2="88" y2="26" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+            <path d="M104 26 A26 26 0 0 1 156 26" stroke="currentColor" stroke-width="1.3" />
+            <line x1="130" y1="2" x2="130" y2="9" stroke="currentColor" stroke-width="1.1" opacity="0.7" />
+            <line x1="111" y1="8" x2="115" y2="13" stroke="currentColor" stroke-width="1.1" opacity="0.7" />
+            <line x1="149" y1="8" x2="145" y2="13" stroke="currentColor" stroke-width="1.1" opacity="0.7" />
+            <line x1="172" y1="26" x2="260" y2="26" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+            <path d="M96 34 Q113 29 130 34 T164 34" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Horizonte ilustrado: Acantilados de Barranco, sol poniente y reflejo en el mar -->
+      <div class="barranco-horizon" aria-hidden="true">
+        <svg class="horizon-svg" viewBox="0 0 1440 210" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffe2a8" />
+              <stop offset="60%" stop-color="#e8945a" />
+              <stop offset="100%" stop-color="#c86446" />
+            </linearGradient>
+            <linearGradient id="cliffBack" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#9e6257" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#5d4558" stop-opacity="0.7" />
+            </linearGradient>
+            <linearGradient id="cliffFront" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4e4b63" stop-opacity="0.78" />
+              <stop offset="100%" stop-color="#173152" stop-opacity="0.96" />
+            </linearGradient>
+          </defs>
+
+          <!-- Gaviotas sutiles -->
+          <path d="M290 54 Q298 46 306 54 Q314 46 322 54" stroke="#8a5244" stroke-width="1.6" fill="none" opacity="0.55" />
+          <path d="M338 40 Q344 34 350 40 Q356 34 362 40" stroke="#8a5244" stroke-width="1.3" fill="none" opacity="0.45" />
+          <path d="M1070 48 Q1078 40 1086 48 Q1094 40 1102 48" stroke="#8a5244" stroke-width="1.5" fill="none" opacity="0.5" />
+
+          <!-- Sol poniente en el horizonte -->
+          <circle cx="720" cy="128" r="56" fill="url(#sunGrad)" opacity="0.92" />
+
+          <!-- Acantilados de la Costa Verde / Barranco -->
+          <path d="M0,132 L0,88 Q120,76 230,96 T460,118 L540,132 Z" fill="url(#cliffBack)" />
+          <path d="M900,132 L980,112 Q1120,86 1260,94 T1440,78 L1440,132 Z" fill="url(#cliffBack)" />
+          <path d="M0,138 L0,108 Q105,102 195,120 T370,138 Z" fill="url(#cliffFront)" />
+          <path d="M1050,138 Q1190,114 1320,118 T1440,104 L1440,138 Z" fill="url(#cliffFront)" />
+
+          <!-- Océano Pacífico -->
+          <path d="M0,132 C260,124 520,140 720,132 C960,122 1220,140 1440,130 L1440,210 L0,210 Z" fill="#173152" />
+
+          <!-- Reflejo dorado del sol sobre el mar -->
+          <g class="sun-shimmer" stroke="#f5c78e" stroke-linecap="round" opacity="0.72">
+            <line x1="658" y1="146" x2="782" y2="146" stroke-width="3" />
+            <line x1="672" y1="158" x2="768" y2="158" stroke-width="2.6" opacity="0.85" />
+            <line x1="686" y1="170" x2="754" y2="170" stroke-width="2.2" opacity="0.7" />
+            <line x1="698" y1="182" x2="742" y2="182" stroke-width="1.8" opacity="0.55" />
+            <line x1="708" y1="194" x2="732" y2="194" stroke-width="1.4" opacity="0.4" />
+          </g>
+        </svg>
+      </div>
+    </header>
+
+    <!-- BANDA OCÉANO AL ATARDECER: CUENTA REGRESIVA -->
+    <section class="section countdown-section" aria-label="Cuenta regresiva">
+      <div class="twilight-glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="section-kicker kicker-light reveal">Falta muy poco</p>
+        <h2 class="section-title title-light reveal">Cuenta regresiva para el sunset</h2>
+
+        <div class="countdown-grid reveal" id="countdown">
+          <div class="countdown-item">
+            <span class="countdown-num" id="cd-days">00</span>
+            <span class="countdown-label">Días</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true"></span>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cd-hours">00</span>
+            <span class="countdown-label">Horas</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true"></span>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cd-mins">00</span>
+            <span class="countdown-label">Min</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true"></span>
+          <div class="countdown-item">
+            <span class="countdown-num" id="cd-secs">00</span>
+            <span class="countdown-label">Seg</span>
+          </div>
+        </div>
+        <p id="countdown-message" class="countdown-done" hidden>
+          ¡Hoy celebramos sus 39 años frente al mar!
+        </p>
+
+        <!-- 39 AÑOS EN NÚMEROS -->
+        <div class="love-stats reveal" aria-label="39 años en números">
+          <div class="stat-pill">
+            <span class="stat-value" data-count="39">0</span>
+            <span class="stat-label">Años de casados</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-value" data-count="14245">0</span>
+            <span class="stat-label">Días juntos</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-value" data-count="5">0</span>
+            <span class="stat-label">Hijos</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-value" data-count="2">0</span>
+            <span class="stat-label">Nietos</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ola de regreso a arena cálida -->
+      <svg class="section-wave wave-to-sand" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,44 C360,92 720,4 1080,54 C1260,78 1360,40 1440,48 L1440,90 L0,90 Z" fill="#faf5ec" />
+      </svg>
+    </section>
+
+    <!-- POSTAL DE ITINERARIO Y LUGAR -->
+    <section class="section details-section" aria-label="Detalles de la celebración">
+      <div class="container">
+        <article class="postcard reveal">
+          <!-- Franja superior sutil estilo postal costera -->
+          <div class="airmail-bar" aria-hidden="true"></div>
+
+          <!-- Estampilla costera decorativa -->
+          <div class="postcard-stamp" aria-hidden="true">
+            <span class="stamp-top">BARRANCO</span>
+            <svg viewBox="0 0 40 30" fill="none">
+              <circle cx="20" cy="14" r="7" stroke="currentColor" stroke-width="1.2" />
+              <path d="M4 22 Q12 18 20 22 T36 22" stroke="currentColor" stroke-width="1.2" />
+              <path d="M8 27 Q14 24 20 27 T32 27" stroke="currentColor" stroke-width="1" opacity="0.7" />
+            </svg>
+            <span class="stamp-bottom">LIMA • PERÚ</span>
+          </div>
+
+          <p class="section-kicker">El plan del domingo</p>
+          <h2 class="postcard-heading">Una tarde de mar, brisa y atardecer</h2>
+
+          <div class="date-banner">
+            <span class="date-day-name">Domingo</span>
+            <span class="date-number">13</span>
+            <span class="date-month-year">Diciembre • 2026</span>
+          </div>
+
+          <p class="anniversary-note">
+            Celebrando su aniversario oficial del lunes 14 de diciembre
+          </p>
+
+          <!-- Línea de tiempo -->
+          <div class="timeline">
+            <div class="timeline-step">
+              <div class="timeline-time">4:00 PM</div>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-info">
+                <h3>Salida desde casa</h3>
+                <p>Salimos juntos a las 4:00 PM rumbo a Barranco para llegar con calma antes de que baje el sol.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="timeline-time">Sunset</div>
+              <div class="timeline-marker is-sun" aria-hidden="true"></div>
+              <div class="timeline-info">
+                <h3>Cena en Restaurante Javier</h3>
+                <p>Bajada de los Baños Nº 408, Barranco. Una cena especial disfrutando el atardecer frente al mar.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sugerencia de vestimenta playera -->
+          <div class="dresscode-pill">
+            <span class="dresscode-icon" aria-hidden="true">☀</span>
+            <span><strong>Estilo sugerido:</strong> Playero casual y cómodo (tonos claros, lino o fresquito para la brisa del mar)</span>
+          </div>
+
+          <!-- Botones de ubicación -->
+          <div class="map-actions">
+            <a
+              class="btn btn-primary"
+              href="https://www.google.com/maps/search/?api=1&query=Restaurante+Javier+Bajada+de+los+Ba%C3%B1os+408+Barranco+Lima"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver en Google Maps
+            </a>
+            <a
+              class="btn btn-outline"
+              href="https://waze.com/ul?q=Restaurante%20Javier%20Bajada%20de%20los%20Banos%20408%20Barranco%20Lima"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Abrir en Waze
+            </a>
+            <button id="calendar-btn" class="btn btn-soft" type="button">
+              Guardar en calendario
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ÁLBUM DE RECUERDOS (GALERÍA POLAROID CON CINTA WASHI) -->
+    <section class="section gallery-section" aria-label="Álbum de recuerdos">
+      <div class="container">
+        <p class="section-kicker reveal">Nuestra historia en fotos</p>
+        <h2 class="section-title reveal">39 años de recuerdos</h2>
+
+        <!-- DESLIZADOR INTERACTIVO: 1987 ↔ HOY -->
+        <div class="compare-block reveal">
+          <p class="compare-hint">Desliza de lado a lado para viajar en el tiempo</p>
+          <div class="compare-frame" id="compare-frame" style="--pos: 50%;">
+            <img
+              class="compare-img compare-after"
+              src="assets/fotos/hoy.jpg"
+              alt="Eduardo e Ingrid hoy"
+            />
+            <img
+              class="compare-img compare-before"
+              src="assets/fotos/antes.jpg"
+              alt="Eduardo e Ingrid jóvenes"
+            />
+            <span class="compare-badge badge-left">Antes</span>
+            <span class="compare-badge badge-right">Hoy</span>
+            <div class="compare-divider" aria-hidden="true">
+              <span class="compare-handle">‹ ›</span>
+            </div>
+            <input
+              id="compare-slider"
+              class="compare-range"
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="Comparar foto de 1987 y foto actual"
+            />
+          </div>
+        </div>
+
+        <p class="section-intro reveal">
+          Toca cualquier foto para verla en grande.
+        </p>
+
+        <div class="polaroid-grid" id="polaroid-grid">
+          <!-- Renderizado dinámico desde script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATORIA DE SU FAMILIA + BRINDIS INTERACTIVO -->
+    <section class="section letter-section" aria-label="Dedicatoria">
+      <div class="container">
+        <article class="dedication-card reveal">
+          <div class="dedication-inner-frame" aria-hidden="true"></div>
+
+          <svg class="dedication-ornament" viewBox="0 0 120 28" fill="none" aria-hidden="true">
+            <path d="M10 18 Q35 6 60 18 T110 18" stroke="currentColor" stroke-width="1.2" opacity="0.6" />
+            <circle cx="60" cy="10" r="3.5" fill="currentColor" opacity="0.85" />
+          </svg>
+
+          <p class="section-kicker">Con todo nuestro cariño</p>
+          <h2 class="dedication-title">Para Mamá y Papá</h2>
+
+          <div class="dedication-body">
+            <p>
+              Treinta y nueve años juntos son un ejemplo inmenso de amor, paciencia, compañerismo y familia.
+              Gracias por cada sacrificio, cada sonrisa y por enseñarnos lo que significa caminar de la mano
+              en los días soleados y también en las mareas altas.
+            </p>
+            <p>
+              Este domingo queremos celebrar su vida juntos viendo el atardecer en Barranco,
+              celebrando todo lo vivido y todos los años hermosos que aún vienen por delante.
+            </p>
+          </div>
+
+          <p class="dedication-sign">Con todo nuestro amor,</p>
+          <p class="dedication-family">
+            Perita &amp; Jano
+            <span class="family-sep" aria-hidden="true">•</span>
+            Teffen &amp; Sori
+            <span class="family-sep" aria-hidden="true">•</span>
+            Meg
+          </p>
+          <p class="dedication-grandkids">y sus nietos Luca &amp; Allegra</p>
+
+          <!-- Botón interactivo de cariño -->
+          <div class="toast-area">
+            <button id="toast-btn" class="toast-btn" type="button">
+              <span class="toast-icon" aria-hidden="true">💛</span>
+              <span>¡Felices 39 años, Mamá y Papá!</span>
+            </button>
+            <p id="toast-feedback" class="toast-feedback" aria-live="polite"></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <svg class="footer-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,42 C360,86 720,2 1080,48 C1260,70 1360,34 1440,44 L1440,80 L0,80 Z" fill="#173152" />
+      </svg>
+      <div class="footer-band">
+        <div class="container">
+          <p class="footer-monogram">E &amp; I</p>
+          <p class="footer-text">14 de Diciembre • 39 Años de Amor</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Capa para destellos del brindis -->
+  <div id="celebration-layer" class="celebration-layer" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       REPRODUCTOR FLOTANTE TIPO VINILO
+       ========================================================= -->
+  <div id="music-widget" class="music-widget" hidden>
+    <button
+      id="music-toggle"
+      class="vinyl-btn"
+      type="button"
+      aria-label="Reproducir o pausar música"
+      aria-pressed="false"
+    >
+      <span class="vinyl-disc" aria-hidden="true">
+        <span class="vinyl-label"></span>
+      </span>
+      <span class="music-meta">
+        <span class="music-track">
+          <span class="music-title">Remember When</span>
+          <span class="music-artist" id="music-status">Alan Jackson</span>
+        </span>
+        <span class="music-bars" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+      </span>
+    </button>
+    <audio id="bg-audio" loop preload="metadata">
+      <source src="assets/musica/cancion.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+
+  <!-- =========================================================
+       LIGHTBOX PARA AMPLIAR FOTOS
+       ========================================================= -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de foto" hidden>
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Cerrar foto">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
