@@ -1434,16 +1434,23 @@ body.locked {
   transform: scale(0.97);
 }
 
+.toast-heart {
+  width: 16px;
+  height: 16px;
+  color: #fde4be;
+  flex-shrink: 0;
+}
+
 .toast-feedback {
   min-height: 24px;
   margin: 12px 0 0;
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 1.12rem;
+  font-size: 1.16rem;
   color: var(--navy);
 }
 
-/* Partículas de brindis */
+/* Partículas finas en paleta dorada y terracota */
 .celebration-layer {
   position: fixed;
   inset: 0;
@@ -1454,9 +1461,10 @@ body.locked {
 
 .spark-particle {
   position: fixed;
-  font-size: 1.25rem;
+  font-size: 0.95rem;
+  line-height: 1;
   pointer-events: none;
-  animation: sparkFly 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: sparkFly 1.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 @keyframes sparkFly {

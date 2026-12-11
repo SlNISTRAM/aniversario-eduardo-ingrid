@@ -51,6 +51,14 @@ const GALLERY_PHOTOS = [
 ];
 
 /* ==========================================================================
+   Empezar siempre desde arriba al recargar
+   ========================================================================== */
+if ('scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
+}
+window.scrollTo(0, 0);
+
+/* ==========================================================================
    Sobre interactivo + Arranque de música
    ========================================================================== */
 const envelopeScreen = document.getElementById('envelope-screen');
@@ -103,6 +111,7 @@ openEnvelopeBtn.addEventListener('click', () => {
   setTimeout(() => {
     envelopeScreen.classList.add('is-dismissed');
     document.body.classList.remove('locked');
+    window.scrollTo(0, 0);
     invitationContent.classList.add('is-visible');
     invitationContent.setAttribute('aria-hidden', 'false');
     musicWidget.hidden = false;
@@ -307,34 +316,36 @@ const toastFeedback = document.getElementById('toast-feedback');
 const celebrationLayer = document.getElementById('celebration-layer');
 
 const TOAST_MESSAGES = [
-  '¡Los amamos muchísimo, Mamá y Papá! 💛',
-  '¡Felices 39 años de amor y familia! ✨',
-  '¡Nos vemos este domingo frente al mar! 🌅'
+  '¡Los amamos muchísimo, Mamá y Papá!',
+  '¡Felices 39 años de amor y familia!',
+  '¡Nos vemos este domingo frente al mar!'
 ];
 let toastCount = 0;
 
 if (toastBtn) {
-  toastBtn.addEventListener('click', (e) => {
+  toastBtn.addEventListener('click', () => {
     const rect = toastBtn.getBoundingClientRect();
     const originX = rect.left + rect.width / 2;
     const originY = rect.top + rect.height / 2;
-    const symbols = ['💛', '✨', '🌅', '🤍', '✦'];
+    const shapes = ['✦', '•', '♥', '✧'];
+    const colors = ['#c86446', '#df9f53', '#e8b382', '#173152'];
 
-    for (let i = 0; i < 22; i++) {
+    for (let i = 0; i < 24; i++) {
       const p = document.createElement('span');
       p.className = 'spark-particle';
-      p.textContent = symbols[i % symbols.length];
+      p.textContent = shapes[i % shapes.length];
+      p.style.color = colors[i % colors.length];
       p.style.left = `${originX}px`;
       p.style.top = `${originY}px`;
 
-      const angle = (Math.PI * 2 * i) / 22 + (Math.random() - 0.5) * 0.4;
-      const dist = 70 + Math.random() * 130;
+      const angle = (Math.PI * 2 * i) / 24 + (Math.random() - 0.5) * 0.35;
+      const dist = 65 + Math.random() * 125;
       p.style.setProperty('--dx', `${Math.cos(angle) * dist}px`);
-      p.style.setProperty('--dy', `${Math.sin(angle) * dist - 40}px`);
-      p.style.setProperty('--rot', `${(Math.random() - 0.5) * 240}deg`);
+      p.style.setProperty('--dy', `${Math.sin(angle) * dist - 36}px`);
+      p.style.setProperty('--rot', `${(Math.random() - 0.5) * 200}deg`);
 
       celebrationLayer.appendChild(p);
-      setTimeout(() => p.remove(), 1550);
+      setTimeout(() => p.remove(), 1500);
     }
 
     toastFeedback.textContent = TOAST_MESSAGES[toastCount % TOAST_MESSAGES.length];
