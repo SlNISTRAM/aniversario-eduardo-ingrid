@@ -24,6 +24,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="locked">
+  <!-- Barra sutil de progreso de lectura -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
   <!-- Textura sutil de papel artesanal -->
   <div class="paper-grain" aria-hidden="true"></div>
 
@@ -278,6 +281,7 @@
     <!-- BANDA OCÉANO AL ATARDECER: CUENTA REGRESIVA -->
     <section class="section countdown-section" aria-label="Cuenta regresiva">
       <div class="twilight-glow" aria-hidden="true"></div>
+      <div class="twilight-stars" id="twilight-stars" aria-hidden="true"></div>
       <div class="container">
         <p class="section-kicker kicker-light reveal">Falta muy poco</p>
         <h2 class="section-title title-light reveal">Cuenta regresiva para el sunset</h2>
@@ -386,10 +390,13 @@
             </div>
           </div>
 
-          <!-- Sugerencia de vestimenta playera -->
+          <!-- Sugerencia de vestimenta playera + nota de brisa -->
           <div class="dresscode-pill">
             <span class="dresscode-icon" aria-hidden="true">☀</span>
-            <span><strong>Estilo sugerido:</strong> Playero casual y cómodo (tonos claros, lino o fresquito para la brisa del mar)</span>
+            <div>
+              <span><strong>Estilo sugerido:</strong> Playero casual y cómodo (tonos claros, lino o fresquito para la tarde).</span>
+              <span class="breeze-note">Lleven una chompita ligera por si refresca la brisa del mar al caer el sol.</span>
+            </div>
           </div>
 
           <!-- Botones de ubicación -->
@@ -529,6 +536,9 @@
         <div class="container">
           <p class="footer-monogram">E &amp; I</p>
           <p class="footer-text">14 de Diciembre • 39 Años de Amor</p>
+          <button id="back-to-top" class="back-to-top" type="button">
+            Volver arriba ↑
+          </button>
         </div>
       </div>
     </footer>

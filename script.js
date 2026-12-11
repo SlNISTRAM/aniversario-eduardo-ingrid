@@ -309,6 +309,35 @@ spawnSunMotes('intro-motes', 16);
 spawnSunMotes('hero-motes', 18);
 
 /* ==========================================================================
+   Primeras estrellas suaves sobre el mar (banda azul)
+   ========================================================================== */
+const twilightStars = document.getElementById('twilight-stars');
+if (twilightStars) {
+  for (let i = 0; i < 18; i++) {
+    const star = document.createElement('span');
+    star.className = 'twilight-star';
+    const size = 1.6 + Math.random() * 2.2;
+    star.style.width = `${size}px`;
+    star.style.height = `${size}px`;
+    star.style.left = `${4 + Math.random() * 92}%`;
+    star.style.top = `${8 + Math.random() * 72}%`;
+    star.style.setProperty('--dur', `${2.8 + Math.random() * 3.5}s`);
+    star.style.setProperty('--delay', `${Math.random() * 4}s`);
+    twilightStars.appendChild(star);
+  }
+}
+
+/* ==========================================================================
+   Botón discreto "Volver arriba"
+   ========================================================================== */
+const backToTopBtn = document.getElementById('back-to-top');
+if (backToTopBtn) {
+  backToTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+/* ==========================================================================
    Brindis interactivo por sus 39 años
    ========================================================================== */
 const toastBtn = document.getElementById('toast-btn');
@@ -395,6 +424,18 @@ function animateStats() {
 }
 
 animateStats();
+
+/* ==========================================================================
+   Barra sutil de progreso de lectura
+   ========================================================================== */
+const scrollProgress = document.getElementById('scroll-progress');
+if (scrollProgress) {
+  window.addEventListener('scroll', () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = scrollable > 0 ? Math.min(100, (window.scrollY / scrollable) * 100) : 0;
+    scrollProgress.style.width = `${pct}%`;
+  }, { passive: true });
+}
 
 /* ==========================================================================
    Guardar evento en calendario (.ics)
