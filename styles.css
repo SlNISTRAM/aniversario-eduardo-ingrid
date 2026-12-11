@@ -1324,6 +1324,34 @@ body.locked {
   margin: 0 0 16px;
 }
 
+.dedication-verse {
+  max-width: 480px;
+  margin: 26px auto 0;
+  padding: 16px 20px;
+  border-top: 1px solid rgba(200, 100, 70, 0.24);
+  border-bottom: 1px solid rgba(200, 100, 70, 0.24);
+}
+
+.dedication-verse p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.15rem, 4vw, 1.32rem);
+  color: var(--navy);
+  line-height: 1.45;
+}
+
+.dedication-verse cite {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
 .dedication-sign {
   margin: 26px 0 6px;
   font-family: var(--font-script);
